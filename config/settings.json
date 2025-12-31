@@ -1,17 +1,48 @@
 {
     "app": {
         "name": "WRO Global Challenger AI",
-        "version": "0.1.0",
+        "version": "0.2.0",
         "debug_mode": true
     },
     "vision": {
         "camera_index": 0,
-        "resolution": [640, 480],
+        "resolution": [
+            640,
+            480
+        ],
         "fps": 30,
         "lane_detection": {
             "roi_height_ratio": 0.5,
             "threshold_min": 200,
             "threshold_max": 255
+        },
+        "object_detection": {
+            "red": {
+                "lower": [
+                    0,
+                    120,
+                    70
+                ],
+                "upper": [
+                    10,
+                    255,
+                    255
+                ],
+                "min_area": 500
+            },
+            "green": {
+                "lower": [
+                    36,
+                    25,
+                    25
+                ],
+                "upper": [
+                    70,
+                    255,
+                    255
+                ],
+                "min_area": 500
+            }
         }
     },
     "control": {
