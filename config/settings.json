@@ -1,0 +1,24 @@
+{
+    "app": {
+        "name": "WRO Global Challenger AI",
+        "version": "0.1.0",
+        "debug_mode": true
+    },
+    "vision": {
+        "camera_index": 0,
+        "resolution": [640, 480],
+        "fps": 30,
+        "lane_detection": {
+            "roi_height_ratio": 0.5,
+            "threshold_min": 200,
+            "threshold_max": 255
+        }
+    },
+    "control": {
+        "kp": 0.5,
+        "ki": 0.0,
+        "kd": 0.1,
+        "base_speed": 40,
+        "max_speed": 70
+    }
+}
