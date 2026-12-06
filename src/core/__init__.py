@@ -1,1 +1,0 @@
-# Core paketi başlatıcı
